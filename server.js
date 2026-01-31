@@ -9,7 +9,8 @@ const shopRoutes = require("./routes/shopRoutes");
 const app = express();
 
 // MIDDLEWARE
-app.use(cors({ origin: "http://localhost:3000" }));
+// app.use(cors({ origin: "http://localhost:3000" }));
+app.use(cors());
 app.use(express.json());
 
 // ROUTES
